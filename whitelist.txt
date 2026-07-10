@@ -22,7 +22,6 @@ galiciabanco.tt.omtrdc.net
 onlinebanking.bancogalicia.com.ar
 static.prod.naranjadev.com
 services.api.wealth-paid.ar.wilobank.com
-#znd5am2znsq8oysf8-ualacx.siteintercept.qualtrics.com
 mobiled.icbc.com.ar
 coredeps.icbc.com.ar
 
@@ -32,7 +31,6 @@ api.binance.com
 www.binance.com
 native.binance.com
 s.binance.com
-#log.bntrace.com
 web3.binance.com
 stream.binance.com
 nbstream.binance.com
@@ -63,37 +61,15 @@ gofile.io
 pixeldrain.com
 f52.workupload.com
 workupload.com
-cold-eu-agl-1.gofile.io
-cold-eu-par-1.gofile.io
-cold-na-phx-10.gofile.io
-cold-na-phx-1.gofile.io
-cold-na-phx-2.gofile.io
-cold-na-phx-3.gofile.io
-cold-na-phx-4.gofile.io
-cold-na-phx-5.gofile.io
-cold-na-phx-6.gofile.io
-cold-na-phx-7.gofile.io
-cold-na-phx-8.gofile.io
-cold-na-phx-9.gofile.io
-cold1.gofile.io
-cold2.gofile.io
-cold3.gofile.io
-cold4.gofile.io
-cold5.gofile.io
-cold6.gofile.io
-cold7.gofile.io
-cold8.gofile.io
-cold9.gofile.io
 
 # Drive.google.com
 clients6.google.com
 addons-pa.clients6.google.com
 drivefrontend-pa.clients6.google.com
-people-pa.clients6.google.com
-peoplestack-pa.clients6.google.com
+#people-pa.clients6.google.com
+#peoplestack-pa.clients6.google.com
 
-# Facebook / Meta / Youtube / Instagram
-# connect.facebook.net
+# Meta / Youtube / Instagram
 www.youtube-nocookie.com
 l.instagram.com
 
@@ -116,10 +92,6 @@ teaserfast.ru
 
 # Fuentes y CDNs comunes
 easylist-downloads.adblockplus.org
-#fonts.gstatic.com
-#fonts.googleapis.com
-# use.fontawesome.com
-#cdn.jsdelivr.net
 
 # Games
 www.skidrowreloaded.com
@@ -142,7 +114,6 @@ api-gat-app.invertironline.com
 gat-app-public.iolinversiones.com
 
 # Microsoft / Google / Google Traductor / Google imagenes
-www.microsoft.com
 settings-win.data.microsoft.com
 storeedgefd.dsx.mp.microsoft.com
 store-images.microsoft.com
