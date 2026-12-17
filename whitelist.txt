@@ -122,6 +122,7 @@ storeedge.microsoft.com
 video-downloads.googleusercontent.com
 ctldl.windowsupdate.com
 chromedriver.storage.googleapis.com
+geminiweb-pa.clients6.google.com
 
 # Mails promos
 app2.salesmanago.pl
