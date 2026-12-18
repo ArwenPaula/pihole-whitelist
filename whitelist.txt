@@ -200,6 +200,7 @@ s3-eu-west-1.amazonaws.com
 us-east-1.amazonaws.com
 api.amazonalexa.com
 msh.amazon.com
+d33z6s1ank2rim.cloudfront.net
 
 # Pluto.tv
 images.pluto.tv
