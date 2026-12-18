@@ -199,6 +199,7 @@ device-messaging-na.amazon.com
 s3-eu-west-1.amazonaws.com
 us-east-1.amazonaws.com
 api.amazonalexa.com
+msh.amazon.com
 
 # Pluto.tv
 images.pluto.tv
