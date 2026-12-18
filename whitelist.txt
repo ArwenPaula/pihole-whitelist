@@ -189,7 +189,7 @@ wa.me
 
 # --------------------------------------------
 
-# Amazon Kindle
+# Amazon Kindle - Alexa
 cognito-identity.us-east-1.amazonaws.com
 unagi-na.amazon.com
 ocsp.rootg2.amazontrust.com
@@ -198,6 +198,7 @@ todo-ta-g7g.amazon.com
 device-messaging-na.amazon.com
 s3-eu-west-1.amazonaws.com
 us-east-1.amazonaws.com
+api.amazonalexa.com
 
 # Pluto.tv
 images.pluto.tv
